@@ -5,7 +5,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(r"C:\Users\sayan\Documents\zecpath-ai-system")
-SHOTS_DIR = ROOT / "day32_screening_system_finalization" / "screenshots"
+SHOTS_DIR = ROOT / "modules.screening.pipeline" / "screenshots"
 SHOTS_DIR.mkdir(parents=True, exist_ok=True)
 
 def generate_terminal_shot(title, command, output, dest_file):
@@ -117,15 +117,15 @@ C:\\USERS\\SAYAN\\DOCUMENTS\\ZECPATH-AI-SYSTEM
 |   +---data (sample_transcripts.json)
 |   +---src (transcript_manager.py)
 |   \\---tests (test_transcript.py)
-+---day24_speech_to_text (stt_engine.py, audio_preprocessor.py)
-+---day25_answer_intent_engine (answer_understanding_engine.py, candidate_info_extractor.py)
-+---day26_screening_scoring_engine (scoring_rubric.py, candidate_scoring.py)
-+---day27_confidence_sentiment_analysis (confidence_analyzer.py, sentiment_analyzer.py)
-+---day28_ai_screening_report_generator (report_generator.py, template_formatter.py)
-+---day29_ai_conversation_flow (flow_controller.py, state_manager.py)
++---modules.screening.speech_to_text (stt_engine.py, audio_preprocessor.py)
++---modules.screening.intent_understanding (answer_understanding_engine.py, candidate_info_extractor.py)
++---modules.screening.scoring (scoring_rubric.py, candidate_scoring.py)
++---modules.screening.behavioral_analysis (confidence_analyzer.py, sentiment_analyzer.py)
++---modules.screening.report_generator (report_generator.py, template_formatter.py)
++---modules.screening.conversation_flow (flow_controller.py, state_manager.py)
 +---day30_screening_system_testing (end_to_end_test_suite.py)
-+---day31_edge_case_failure_handling (error_recovery_manager.py)
-+---day32_screening_system_finalization
++---modules.screening.edge_case_handling (error_recovery_manager.py)
++---modules.screening.pipeline
 |   +---docs
 |   |       api_documentation.md
 |   |       day32_screening_system_finalization_report.md
@@ -149,13 +149,13 @@ C:\\USERS\\SAYAN\\DOCUMENTS\\ZECPATH-AI-SYSTEM
 
     generate_terminal_shot(
         "Windows PowerShell — Day 32 Screening Subsystem File Architecture",
-        "tree /F day32_screening_system_finalization src tests",
+        "tree /F modules.screening.pipeline src tests",
         tree_out,
         SHOTS_DIR / "01_project_structure.png"
     )
 
     # 11. Automated Test Results
-    pytest_cmd = "pytest day22_hr_screening_dataset/tests day23_transcript_data_architecture/tests day24_speech_to_text/tests day25_answer_intent_engine/tests day26_screening_scoring_engine/tests day27_confidence_sentiment_analysis/tests day28_ai_screening_report_generator/tests day29_ai_conversation_flow/tests day30_screening_system_testing/tests day31_edge_case_failure_handling/tests day32_screening_system_finalization/tests tests/test_day24_day32.py -v"
+    pytest_cmd = "pytest day22_hr_screening_dataset/tests day23_transcript_data_architecture/tests modules.screening.speech_to_text/tests modules.screening.intent_understanding/tests modules.screening.scoring/tests modules.screening.behavioral_analysis/tests modules.screening.report_generator/tests modules.screening.conversation_flow/tests day30_screening_system_testing/tests modules.screening.edge_case_handling/tests modules.screening.pipeline/tests tests/test_day24_day32.py -v"
     res = subprocess.run(pytest_cmd, shell=True, capture_output=True, text=True, cwd=str(ROOT))
     output = res.stdout + res.stderr
     lines = [l for l in output.splitlines() if "PASSED" in l or "passed in" in l or "test session" in l or "rootdir" in l]

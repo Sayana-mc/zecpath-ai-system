@@ -540,10 +540,10 @@ def main() -> None:
             # Terminal screenshots (real pytest + startup + git status + repo layout)
             p_fast = subprocess.run(
                 [sys.executable, "-m", "pytest",
-                 "day61_ai_monitoring_observability/tests/",
-                 "day63_demo_dataset_creation/tests/",
-                 "day64_internal_review/tests/",
-                 "day65_final_enhancements_feature_polish/tests/",
+                 "modules.observability_monitor/tests/",
+                 "modules.demo_dataset_builder/tests/",
+                 "modules.walkthrough_review/tests/",
+                 "modules.feature_polish/tests/",
                  "tests/test_ats_scoring_engine.py",
                  "tests/test_schemas.py",
                  "tests/test_fairness.py", "-v"],

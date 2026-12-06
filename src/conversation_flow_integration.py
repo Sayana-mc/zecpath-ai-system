@@ -3,10 +3,10 @@
 import uuid
 from typing import Any
 
-from day29_ai_conversation_flow.src.conversation_flow import ConversationFlow
-from day29_ai_conversation_flow.src.conversation_state import ConversationState
-from day29_ai_conversation_flow.src.decision_tree import ConversationDecisionTree
-from day29_ai_conversation_flow.src.error_handler import ConversationErrorHandler as ErrorHandler
+from modules.screening.conversation_flow.src.conversation_flow import ConversationFlow
+from modules.screening.conversation_flow.src.conversation_state import ConversationState
+from modules.screening.conversation_flow.src.decision_tree import ConversationDecisionTree
+from modules.screening.conversation_flow.src.error_handler import ConversationErrorHandler as ErrorHandler
 
 try:
     from . import database

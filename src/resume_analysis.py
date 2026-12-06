@@ -3,20 +3,20 @@
 import re
 from typing import Any
 
-from day11_education_certification.src.certification_parser import (
+from modules.resume_parsing.education.src.certification_parser import (
     extract_certifications,
 )
-from day10_experience_relevance.src.experience_parser import (
+from modules.resume_parsing.experience.src.experience_parser import (
     calculate_total_experience,
     parse_experience_section,
 )
-from day11_education_certification.src.education_parser import (
+from modules.resume_parsing.education.src.education_parser import (
     parse_education_section,
 )
-from day8_resume_section_segmentation.src.segmentation_engine import (
+from modules.resume_parsing.segmentation.src.segmentation_engine import (
     segment_resume,
 )
-from day9_skill_extraction.src.skill_extractor import (
+from modules.resume_parsing.skills.src.skill_extractor import (
     deduplicate_skills,
     extract_skills_from_sections,
     extract_skills_from_text,

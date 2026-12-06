@@ -228,7 +228,7 @@ def test_day28_screening_report_generation(client):
 
 def test_day29_conversation_state_flow():
     """Verify conversation flow state machine transitions."""
-    from day29_ai_conversation_flow.src.conversation_flow import ConversationFlow
+    from modules.screening.conversation_flow.src.conversation_flow import ConversationFlow
     c_flow = ConversationFlow()
     
     start_res = c_flow.start()

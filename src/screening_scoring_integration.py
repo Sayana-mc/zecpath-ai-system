@@ -4,8 +4,8 @@ import json
 import uuid
 from typing import Any
 
-from day26_screening_scoring_engine.src.scoring_engine import ScreeningScoringEngine
-from day26_screening_scoring_engine.src.question_scorer import QuestionScorer
+from modules.screening.scoring.src.scoring_engine import ScreeningScoringEngine
+from modules.screening.scoring.src.question_scorer import QuestionScorer
 
 try:
     from . import database

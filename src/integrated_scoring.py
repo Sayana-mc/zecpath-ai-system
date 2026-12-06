@@ -5,9 +5,9 @@ from __future__ import annotations
 from functools import lru_cache
 from typing import TYPE_CHECKING, Any
 
-from day12_semantic_matching.src.similarity_engine import cosine_similarity
-from day13_ats_scoring.src.ats.scoring_engine import generate_score_breakdown
-from day13_ats_scoring.src.scoring_parameters import (
+from modules.ats.semantic_matching.src.similarity_engine import cosine_similarity
+from modules.ats.scoring.src.ats.scoring_engine import generate_score_breakdown
+from modules.ats.scoring.src.scoring_parameters import (
     education_alignment_score,
     experience_relevance_score,
     skill_match_score,
@@ -17,12 +17,12 @@ from .resume_analysis import build_resume_matching_text, extract_resume_data
 from .services import calculate_candidate_match
 
 if TYPE_CHECKING:
-    from day12_semantic_matching.src.embedding_engine import EmbeddingEngine
+    from modules.ats.semantic_matching.src.embedding_engine import EmbeddingEngine
 
 
 @lru_cache(maxsize=1)
 def _embedding_engine() -> EmbeddingEngine:
-    from day12_semantic_matching.src.embedding_engine import EmbeddingEngine
+    from modules.ats.semantic_matching.src.embedding_engine import EmbeddingEngine
 
     return EmbeddingEngine(local_files_only=True)
 

@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import date
 from typing import Any
 
-from day9_skill_extraction.src.skill_normalizer import normalize_skill_name
+from modules.resume_parsing.skills.src.skill_normalizer import normalize_skill_name
 
 
 def _canonical_skill(value: str) -> str:

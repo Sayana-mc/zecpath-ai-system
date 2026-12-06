@@ -1,1 +1,0 @@
-Python SQL pandas. Basic statistics and introductory machine learning.

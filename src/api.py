@@ -581,7 +581,7 @@ def create_screening_report(
     candidate_id: str, request: ScreeningReportRequest
 ) -> dict:
     candidate = _candidate_or_404(candidate_id)
-    from day25_answer_intent_engine.src.answer_understanding_engine import (
+    from modules.screening.intent_understanding.src.answer_understanding_engine import (
         AnswerUnderstandingEngine,
     )
 

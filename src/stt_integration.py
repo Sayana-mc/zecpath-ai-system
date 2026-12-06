@@ -5,8 +5,8 @@ import uuid
 from pathlib import Path
 from typing import Any
 
-from day24_speech_to_text.src.stt_processor import SpeechToTextProcessor
-from day24_speech_to_text.src.transcript_normalizer import normalize_transcription
+from modules.screening.speech_to_text.src.stt_processor import SpeechToTextProcessor
+from modules.screening.speech_to_text.src.transcript_normalizer import normalize_transcription
 
 try:
     from . import database
@@ -51,7 +51,7 @@ class STTIntegration:
 
     def clean_transcript(self, raw_text: str) -> str:
         """Clean raw transcript text using transcript cleaner rules."""
-        from day24_speech_to_text.src.transcript_cleaner import clean_transcript
+        from modules.screening.speech_to_text.src.transcript_cleaner import clean_transcript
         res = clean_transcript(raw_text)
         if isinstance(res, dict):
             return res.get("clean_text", "")

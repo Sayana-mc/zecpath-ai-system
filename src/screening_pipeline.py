@@ -27,7 +27,7 @@ class ScreeningPipeline:
         self, candidate_id: str, answers: dict[str, str]
     ) -> dict[str, Any]:
         """Process candidate answers through the consolidated Day 32 screening pipeline."""
-        from day32_screening_system_finalization.src.screening_pipeline import (
+        from modules.screening.pipeline.src.screening_pipeline import (
             ScreeningPipeline as Day32ScreeningPipeline,
         )
         return Day32ScreeningPipeline().process_candidate(candidate_id, answers)
@@ -290,7 +290,7 @@ class ScreeningPipeline:
         answers: dict[str, str],
     ) -> dict[str, Any]:
         """Process all answers for a candidate and produce screening results."""
-        from day32_screening_system_finalization.src.screening_pipeline import (
+        from modules.screening.pipeline.src.screening_pipeline import (
             ScreeningPipeline as Day32ScreeningPipeline,
         )
 

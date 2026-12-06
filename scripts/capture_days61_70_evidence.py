@@ -123,9 +123,9 @@ def main() -> None:
 
         # Terminal Evidence
         term = context.new_page()
-        _capture_terminal(term, [sys.executable, "-m", "pytest", "day61_ai_monitoring_observability/tests/", "-v"], EVIDENCE_ROOT / "Day_61_Monitoring" / "day61_monitoring_tests_terminal.png", "Day 61 Monitoring Tests")
+        _capture_terminal(term, [sys.executable, "-m", "pytest", "modules.observability_monitor/tests/", "-v"], EVIDENCE_ROOT / "Day_61_Monitoring" / "day61_monitoring_tests_terminal.png", "Day 61 Monitoring Tests")
         _capture_terminal(term, [sys.executable, "scripts/seed_days51_55_demo_data.py"], EVIDENCE_ROOT / "Day_63_Demo_Dataset" / "day63_dataset_seed_terminal.png", "Day 63 Demo Dataset Seeding")
-        _capture_terminal(term, [sys.executable, "-m", "pytest", "day65_final_enhancements_feature_polish/tests/", "tests/test_ats_scoring_engine.py", "-v"], EVIDENCE_ROOT / "Day_65_Feature_Polish" / "day65_day65_tests_terminal.png", "Day 65 Feature Polish Tests")
+        _capture_terminal(term, [sys.executable, "-m", "pytest", "modules.feature_polish/tests/", "tests/test_ats_scoring_engine.py", "-v"], EVIDENCE_ROOT / "Day_65_Feature_Polish" / "day65_day65_tests_terminal.png", "Day 65 Feature Polish Tests")
         _capture_terminal(term, [sys.executable, "scripts/build_day66_presentation.py"], EVIDENCE_ROOT / "Day_66_Presentation" / "day66_pptx_generation_terminal.png", "Day 66 PowerPoint Generation")
         _capture_terminal(term, [sys.executable, "-m", "pytest", "tests/test_day53_day60.py", "tests/test_day51_55_comprehensive.py", "-v"], EVIDENCE_ROOT / "Day_68_Testing" / "day68_backend_test_results.png", "Day 68 Regression Verification")
         _capture_terminal(term, ["powershell", "-NoProfile", "-Command", "Get-ChildItem final_submission -Depth 1 | Select-Object Name"], EVIDENCE_ROOT / "Day_69_Submission" / "day69_final_submission_structure_terminal.png", "Day 69 Final Submission Structure")

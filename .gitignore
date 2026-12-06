@@ -15,10 +15,14 @@ htmlcov/
 .env
 .env.*
 
-# Logs
+# Logs & Runtime Data
 logs/*.log
+logs/*.jsonl
 data/*.sqlite3
 uploads/
+
+# Daily Report & Uploaded PDFs
+*.pdf
 
 # IDE
 .vscode/

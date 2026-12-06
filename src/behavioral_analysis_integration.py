@@ -3,9 +3,9 @@
 import uuid
 from typing import Any
 
-from day27_confidence_sentiment_analysis.src.sentiment_analyzer import SentimentAnalyzer
-from day27_confidence_sentiment_analysis.src.confidence_analyzer import ConfidenceAnalyzer
-from day27_confidence_sentiment_analysis.src.behavioral_analyzer import BehavioralAnalyzer
+from modules.screening.behavioral_analysis.src.sentiment_analyzer import SentimentAnalyzer
+from modules.screening.behavioral_analysis.src.confidence_analyzer import ConfidenceAnalyzer
+from modules.screening.behavioral_analysis.src.behavioral_analyzer import BehavioralAnalyzer
 
 try:
     from . import database

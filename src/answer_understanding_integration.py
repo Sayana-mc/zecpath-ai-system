@@ -4,10 +4,10 @@ import json
 import uuid
 from typing import Any
 
-from day25_answer_intent_engine.src.answer_understanding_engine import AnswerUnderstandingEngine
-from day25_answer_intent_engine.src.intent_classifier import IntentClassifier
-from day25_answer_intent_engine.src.information_extractor import extract_information
-from day25_answer_intent_engine.src.answer_validator import validate_answer
+from modules.screening.intent_understanding.src.answer_understanding_engine import AnswerUnderstandingEngine
+from modules.screening.intent_understanding.src.intent_classifier import IntentClassifier
+from modules.screening.intent_understanding.src.information_extractor import extract_information
+from modules.screening.intent_understanding.src.answer_validator import validate_answer
 
 try:
     from . import database

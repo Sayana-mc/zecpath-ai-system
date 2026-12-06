@@ -3,9 +3,9 @@
 import uuid
 from typing import Any
 
-from day31_edge_case_failure_handling.src.edge_case_handler import EdgeCaseHandler
-from day31_edge_case_failure_handling.src.retry_manager import RetryManager
-from day31_edge_case_failure_handling.src.clarification_manager import ClarificationManager
+from modules.screening.edge_case_handling.src.edge_case_handler import EdgeCaseHandler
+from modules.screening.edge_case_handling.src.retry_manager import RetryManager
+from modules.screening.edge_case_handling.src.clarification_manager import ClarificationManager
 
 try:
     from . import database

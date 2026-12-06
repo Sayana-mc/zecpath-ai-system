@@ -4,8 +4,8 @@ import json
 import uuid
 from typing import Any
 
-from day28_ai_screening_report_generator.src.report_builder import ScreeningReportBuilder
-from day28_ai_screening_report_generator.src.report_formatter import RecruiterReportFormatter
+from modules.screening.report_generator.src.report_builder import ScreeningReportBuilder
+from modules.screening.report_generator.src.report_formatter import RecruiterReportFormatter
 
 try:
     from . import database
