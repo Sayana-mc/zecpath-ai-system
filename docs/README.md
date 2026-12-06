@@ -1,108 +1,56 @@
-# Zecpath documentation index
+# ZecPath Documentation Index
 
-This folder is the entry point for current, evidence-based project
-documentation. Historical stage-specific reports remain in their original
-folders so their inputs, code, tests, and outputs stay together. The presence
-of a stage report does not mean that stage is integrated into the root
-recruiter application.
+Central technical documentation index for the **ZecPath AI Hiring System**.
 
-## Current application documentation
+---
 
-- [Project README](../README.md) — setup, account initialization, environment
-  variables, API reference, tests, limitations, and local demo workflow.
-- [Verified root architecture](architecture/ATS_Architecture.md) — actual app
-  entrypoint and data flow.
-- [System architecture](system_architecture.md) — current root-app components,
-  trust boundaries, and integrated versus prototype stages.
-- [Database schema](database_schema.md) — SQLite tables, relationships, and
-  persistence behavior.
-- [API documentation](api_documentation.md) — root route contracts and auth
-  requirements.
-- [Setup and run guide](setup_and_run.md) — Windows commands, first account,
-  reset, URL, Postman, and tests.
-- [ATS scoring methodology](ats_scoring_methodology.md) — active Day 9–13
-  inputs, weights, formula, and cautions.
-- [Day 13 scoring methodology](day13_ats_scoring_methodology.md) — root
-  component evidence, missing-data behavior, and unvalidated-score limits.
-- [Resume processing](resume_processing.md) — upload validation, extraction,
-  retention, and failure behavior.
-- [Known limitations](known_limitations.md) — integration boundary and
-  operational gaps.
-- [Testing report](testing_report.md) — measured tests and synthetic browser
-  verification.
-- [Day 1–15 task-level audit](day01_day15_implementation_audit.md),
-  [implementation report](day01_day15_implementation_report.md),
-  [test report](day01_day15_test_report.md), and
-  [known limitations](day01_day15_known_limitations.md) — first-fifteen-day
-  status with evidence and blockers.
-- [Progress checkpoint](day01_day15_implementation_progress.md) — remaining
-  work for the Day 1–15 scope.
-- [Day 1–68 audit](day01_day68_audit.md) and
-  [integration report](day01_day68_integration_report.md) — inventory,
-  evidence, verification gates, and explicit limits.
-- [Developer guide](developer_guide/Developer_Guide.md) — Windows setup,
-  testing, and troubleshooting.
-- [Daily report catalog](daily_reports.md) — historical module themes and
-  selected evidence.
-- [AI roadmap](ai_roadmap.md) — implemented deterministic capabilities versus
-  proposed AI work.
-- [Day 16/20 integration and verification](day16_day20_integration.md) —
-  distinguishes the standalone Day 16 demo from the root API and documents the
-  Day 9-13 scoring integration and evidence.
-- [Days 16–23 audit](day16_day23_implementation_audit.md),
-  [implementation report](day16_day23_implementation_report.md),
-  [test report](day16_day23_test_report.md),
-  [known limitations](day16_day23_known_limitations.md), and
-  [progress checkpoint](day16_day23_implementation_progress.md) — current
-  phase status and evidence.
-- [Day 16 root API integration](day16_root_api_integration.md),
-  [Day 17 ATS evaluation](day17_ats_evaluation.md),
-  [Day 18 performance validation](day18_performance_validation.md),
-  [Day 19 root technical documentation](day19_root_technical_documentation.md),
-  [Day 20 scoring review](day20_scoring_review.md),
-  [Day 21 eligibility](day21_eligibility_decision_support.md),
-  [Day 22 screening questions](day22_screening_question_bank.md), and
-  [Day 23 transcript architecture](day23_transcript_data_architecture.md).
-- [Postman collection](../postman/ZecPath%20Recruiter%20API.postman_collection.json)
-  and [local environment](../postman/ZecPath%20Local.postman_environment.json)
-  — synthetic recruiter API workflow; no credentials are included.
-- [Internship portfolio](internship_portfolio.md) — evidence-based portfolio
-  summary.
+## Architecture & Technical Reference
 
-## Day 68 release-readiness submission
+| Document | Description |
+| :--- | :--- |
+| [System Architecture](architecture/system_architecture.md) | Component layout across the FastAPI backend, Vanilla JS frontend, domain modules, SQLite persistence, and observability middleware. |
+| [Technical Handbook](architecture/technical_handbook.md) | Operational overview of authentication, RBAC, telemetry, and the 10-stage recruitment pipeline. |
+| [API Documentation](architecture/api_documentation.md) | Summary of the 125 `/api/v1/*` REST endpoints and interactive OpenAPI (`/docs`) surface. |
+| [Data Models](architecture/data_models.md) | Pydantic schemas (`src/schemas.py`) and SQLite tables (`src/database.py`). |
+| [Scoring Logic](architecture/scoring_logic.md) | 4-factor ATS weights, eligibility gates, stage rubrics, missing-round renormalization, and recommendation confidence rules. |
+| [Module Reference](architecture/module_reference.md) | Responsibility map for core backend modules in `src/` and domain packages in `modules/`. |
+| [AI & Processing Classification](architecture/ai_module_classification.md) | Honest module-by-module breakdown of local ML/NLP embeddings, rule-based logic, static AST analysis, and human inputs. |
+| [Project-Wide Technical Audit](architecture/project_wide_technical_audit.md) | Full-stack capability matrix, integration status, and production-readiness gap analysis. |
 
-- [Repository audit](../day68_release_readiness/day68_audit_report.md)
-- [Bug-fix report](../day68_release_readiness/day68_bug_fix_report.md)
-- [Integration report](../day68_release_readiness/day68_integration_report.md)
-- [Test report](../day68_release_readiness/day68_test_report.md)
-- [Security report](../day68_release_readiness/day68_security_report.md)
-- [Performance report](../day68_release_readiness/day68_performance_report.md)
-- [Final validation](../day68_release_readiness/day68_final_validation.md)
-- [Release notes](../day68_release_readiness/day68_release_notes.md)
-- [Final ATS report](reports/Final_ATS_Report.md)
+---
 
-## Existing technical and governance documents
+## Setup, Deployment & Roadmap Guides
 
-- [Day 15 fairness notes](bias_reduction.md) — stage-level fairness methods.
-  The root now applies limited personal-data masking in semantic matching;
-  this does not constitute a fairness evaluation. See
-  [Day 15 integration status](day15_fairness_normalization_and_bias_reduction.md).
-- [Day 24 speech-to-text notes](day24_documentation.md) — Faster-Whisper
-  prototype and limitations; not connected to root API workflows.
-- [Day 19 ATS developer guide](../day19_ats_documentation/docs/ATS_Technical_Documentation.md)
-- [Day 20 production-readiness checklist](../day20_ats_final_review/docs/Production_Readiness_Checklist.md)
-- [Day 43 ethics/compliance documentation](../day43_ethics_compliance_review/docs/ai_ethics_documentation.md)
-- [Day 55 security governance framework](../day55_security_ai_governance/docs/security_framework.md)
-- [Day 60 synthetic benchmark report](../day60_performance_scalability/output/benchmark_report.md)
-- [Day 61 observability prototype](../day61_ai_monitoring_observability/README.md)
-- [Day 62 technical handbook](../day62_documentation_master_file/README.md) — includes explicit caveats that its planned architecture/API items need source verification.
-- [Day 64 internal review](../day64_internal_review/README.md)
-- [Day 65 final enhancements](../day65_final_enhancements_feature_polish/README.md)
+| Document | Description |
+| :--- | :--- |
+| [Setup Guide](guides/setup_guide.md) | Environment prerequisites, recruiter account initialization, demo seeding, and local server startup. |
+| [Deployment Guide](guides/deployment_guide.md) | Local single-node runtime configuration vs. target production infrastructure requirements. |
+| [Knowledge Transfer Guide](guides/knowledge_transfer_guide.md) | Developer onboarding, key entrypoints, demo execution steps, and troubleshooting. |
+| [Engineering & AI Roadmap](guides/ai_roadmap.md) | Clear separation between implemented features, prototype limitations, and planned production enhancements. |
 
-## Documentation accuracy
+---
 
-The root app is a small local FastAPI service and dashboard. Many numbered
-folders are independent exercises, simulations, or plans. Consult the current
-root API, schemas, tests, and [Day 1–68 integration report](day01_day68_integration_report.md)
-before describing a historical module as a live feature. No document here
-certifies production readiness.
+## Validation, Performance & Quality Reports
+
+| Document | Description |
+| :--- | :--- |
+| [System Validation Report](reports/system_validation_report.md) | End-to-end API, UI, security, and regression validation summary. |
+| [Feature Enhancement Report](reports/feature_enhancement_report.md) | Pipeline consistency, validation safeguards, and report-generation enhancements. |
+| [Performance Test Report](reports/performance_test_report.md) | Local endpoint latency benchmarks, repeated query timings, and concurrent request checks. |
+| [Regression Test Report](reports/regression_test_report.md) | Automated unit and integration suite execution summary. |
+| [Known Issues & Limitations](reports/known_issues.md) | Documented prototype constraints and non-production boundaries. |
+| [Completion & Evidence Index](reports/final_completion_and_evidence_index.md) | Consolidated verification index linking test outputs, reports, presentation, and screenshot manifests. |
+
+---
+
+## Schemas, Presentation & Visual Evidence
+
+- **JSON Schemas (`docs/schemas/`):** [resume_schema.json](schemas/resume_schema.json), [job_description_schema.json](schemas/job_description_schema.json), [skill_schema.json](schemas/skill_schema.json), [experience_schema.json](schemas/experience_schema.json), [screening_question.schema.json](schemas/screening_question.schema.json), [screening_transcript.schema.json](schemas/screening_transcript.schema.json)
+- **Presentation & Diagrams (`presentation/`):** [ZecPath_Final_Presentation.pptx](../presentation/ZecPath_Final_Presentation.pptx), [slide_content.md](../presentation/slide_content.md), [system_architecture.png](../presentation/diagrams/system_architecture.png), [hiring_pipeline.png](../presentation/diagrams/hiring_pipeline.png), [ai_module_interaction.png](../presentation/diagrams/ai_module_interaction.png), [data_flow.png](../presentation/diagrams/data_flow.png)
+- **Verified Application Screenshots (`docs/screenshots/`):**
+  - [End-to-End Pipeline](screenshots/pipeline_e2e/screenshot_manifest.md)
+  - [Presentation Screens](screenshots/presentation/screenshot_manifest.md)
+  - [Mock Demo Rehearsal](screenshots/mock_demo/screenshot_manifest.md)
+  - [Validation & Performance](screenshots/validation_and_performance/screenshot_manifest.md)
+  - [Documentation & Repository](screenshots/documentation/screenshot_manifest.md)
+  - [Final Demo & Handover](screenshots/final_demo/screenshot_manifest.md)
